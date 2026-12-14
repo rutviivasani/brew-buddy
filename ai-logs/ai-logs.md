@@ -327,10 +327,6 @@ Try it and tell me what to change: spin speed, colours, bean count, or the text.
 me - ![my reference images](images/image-4.png)
 [I added reference images.]
 
-[screenshot: the hazelnut section before this change (showcase_5)]
-
-![hazelnut section, showcase_5](images/hazelnut-showcase-5.png)
-
 claude - Sure, I'll take it from here. First I need to get the page file from your Downloads folder.
 
 Your page draws everything in Three.js 3D code. I'll rebuild the materials and models to look photographic, using your references as the guide. First I'm setting up a local copy so I can test it.
@@ -349,6 +345,14 @@ Hazelnut section: Whole hazelnuts and chopped pieces now fall in place of the sh
 [screenshot: the hazelnut section at this stage. The ribbon looked like glossy plastic.]
 
 ![hazelnut ribbon looking like plastic](images/hazelnut-glossy-ribbon-before.png)
+
+[screenshot: later version (showcase_5)]
+
+![hazelnut section, showcase_5](images/hazelnut-showcase-5.png)
+
+[screenshot: Claude's "more realistic version" (showcase_6)]
+
+![hazelnut section, showcase_6](images/hazelnut-showcase-6.png)
 
 me - how to tell claude to improve this hazelnut swirl and make it realistic
 
@@ -374,10 +378,6 @@ What I want:
 
 Keep the brand colours, the layout, the bottle and the typography exactly as they are.
 Before you edit anything, tell me how the swirl is built now (image, SVG or CSS) and what the most realistic option is.
-
-[screenshot: the hazelnut section after Claude's "more realistic version" (showcase_6)]
-
-![hazelnut section, showcase_6](images/hazelnut-showcase-6.png)
 
 me - Current problems:
 - The ribbon is the same thickness everywhere and looks like glossy plastic.
@@ -417,6 +417,10 @@ Depth blur: The parts nearest the camera (over "HAZ") and farthest away (the sha
 Layering: The syrup always passes behind the bottle. It also fades out softly behind the body text, and the text has a light shadow, so "6 BOTTLES" and the description stay readable.
 
 One thing to look out for: where a sharp section meets a blurred one, you may see a small step in focus. If it bothers you, tell me and I'll soften it.
+
+[screenshot: the final hazelnut screen on my site (part_a/index.html)]
+
+![final hazelnut screen](images/hazelnut-final.png)
 
 ## A6. Details section, FAQs and reviews
 
