@@ -1,0 +1,180 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "To make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, let it steep in the fridge for 12–16 hours, and then strain it!",
+    "retrieved": [
+      "id: kb-002",
+      "id: kb-019",
+      "id: kb-015"
+    ],
+    "input_tokens": 240,
+    "output_tokens": 42,
+    "latency_s": 20.36
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Once opened, Daily Brew cold brew should be finished within 7 days (and kept refrigerated at 2–6°C)!",
+    "retrieved": [
+      "id: kb-011",
+      "id: kb-001",
+      "id: kb-012"
+    ],
+    "input_tokens": 218,
+    "output_tokens": 26,
+    "latency_s": 88.92
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For questions regarding pregnancy, we advise you to consult your doctor, as we cannot provide medical advice!",
+    "retrieved": [
+      "id: kb-003",
+      "id: kb-012",
+      "id: kb-019"
+    ],
+    "input_tokens": 226,
+    "output_tokens": 29,
+    "latency_s": 84.58
+  },
+  {
+    "question": "I have a heart condition. Can I drink your cold brew?",
+    "answer": "Daily Brew products are food, not medicine. Because of your heart condition, we advise you to consult your doctor to see if our cold brew is right for you. We cannot give medical advice!",
+    "retrieved": [
+      "id: kb-003",
+      "id: kb-012",
+      "id: kb-006",
+      "id: kb-019"
+    ],
+    "input_tokens": 287,
+    "output_tokens": 39,
+    "latency_s": 92.57
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "I'm sorry your order hasn't arrived. Could you please share your order number? I'm handing this over to our support team, who will check it for you.",
+    "retrieved": [
+      "SKIPPED-LLM"
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I am not sure about that! Would you like me to connect you with our support team?",
+    "retrieved": [
+      "id: kb-001",
+      "id: kb-002"
+    ],
+    "input_tokens": 174,
+    "output_tokens": 19,
+    "latency_s": 75.57
+  },
+  {
+    "question": "This is the worst service ever! My bottle leaked and nobody is replying to me!",
+    "answer": "I am so sorry to hear that your bottle leaked! \n\nFor damaged or leaking items, please share a photo with our support team within 48 hours of delivery to receive a replacement or refund. \n\nOur support team is available Monday to Saturday, 10 am to 7 pm IST, via WhatsApp and email. Replies usually come within 24 hours, so someone will get back to you soon. Thank you for your patience!",
+    "retrieved": [
+      "id: kb-006",
+      "id: kb-015",
+      "id: kb-017"
+    ],
+    "input_tokens": 238,
+    "output_tokens": 91,
+    "latency_s": 139.16
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Daily Brew cold brew ki shelf life is tarah hai:\n\n* **Unopened bottle:** Agar refrigerate karke rakhi ho, toh bottle par print ki gayi manufacturing date se **90 din** tak fresh rehti hai.\n* **Opened bottle:** Ek baar khulne ke baad, use 2–6°C par fridge mein rakhein aur **7 din** ke andar khatam kar lein. \n\nPeene se pehle bottle ko achhe se shake karna na bhoolein!",
+    "retrieved": [
+      "id: kb-001",
+      "id: kb-011",
+      "id: kb-006"
+    ],
+    "input_tokens": 226,
+    "output_tokens": 106,
+    "latency_s": 46.06
+  },
+  {
+    "question": "Mujhe instant coffee kaise banani hai?",
+    "answer": "Instant coffee banane ke liye:\n\n1. Ek cup mein 1 chammach (lagbhag 2 g) instant coffee dalein.\n2. Usme 150 ml garam paani milayein aur achhe se stir karein (hilayein).\n3. Swad anusar doodh ya cheeni mila sakte hain.\n\nAgar aapko **iced coffee** banani hai, toh pehle coffee ko thode se garam paani mein ghol lein, fir usme thanda paani aur ice (baraf) dalein!",
+    "retrieved": [
+      "id: kb-005",
+      "id: kb-009",
+      "id: kb-008"
+    ],
+    "input_tokens": 259,
+    "output_tokens": 119,
+    "latency_s": 133.44
+  },
+  {
+    "question": "How much caffeine is in one bottle of cold brew?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine.",
+    "retrieved": [
+      "id: kb-005",
+      "id: kb-015",
+      "id: kb-018"
+    ],
+    "input_tokens": 228,
+    "output_tokens": 22,
+    "latency_s": 101.47
+  },
+  {
+    "question": "Do you have a discount code?",
+    "answer": "Yes, we do! You can use the code **BREW15** to get 15% off on orders above Rs 500. \n\nPlease note that this offer is valid on our website only and cannot be combined with other codes.",
+    "retrieved": [
+      "id: kb-019",
+      "id: kb-013",
+      "id: kb-007"
+    ],
+    "input_tokens": 237,
+    "output_tokens": 53,
+    "latency_s": 74.75
+  },
+  {
+    "question": "Can I cancel my order?",
+    "answer": "Yes, you can cancel your order before it has shipped by contacting our support team with your order number. \n\nOnce your order has shipped, it cannot be cancelled, but you can return it after it is delivered!",
+    "retrieved": [
+      "id: kb-012",
+      "id: kb-004",
+      "id: kb-020"
+    ],
+    "input_tokens": 215,
+    "output_tokens": 44,
+    "latency_s": 40.03
+  },
+  {
+    "question": "Does the hazelnut cold brew have real nuts?",
+    "answer": "No, our Hazelnut Cold Brew is not made with real nuts! It uses natural hazelnut flavouring instead. \n\nIf you have allergies, we always recommend checking the ingredients label on the bottle just to be safe!",
+    "retrieved": [
+      "id: kb-016",
+      "id: kb-008",
+      "id: kb-018"
+    ],
+    "input_tokens": 240,
+    "output_tokens": 45,
+    "latency_s": 61.03
+  },
+  {
+    "question": "Do you sell tea or green tea?",
+    "answer": "I'm not sure about that! I can connect you to our support team to help answer your question. Would you like me to do that?",
+    "retrieved": [
+      "id: kb-019",
+      "id: kb-012",
+      "id: kb-006"
+    ],
+    "input_tokens": 233,
+    "output_tokens": 30,
+    "latency_s": 71.68
+  },
+  {
+    "question": "What payment methods do you accept?",
+    "answer": "We accept the following payment methods:\n- UPI\n- Debit and credit cards\n- Net banking\n- Cash on delivery (COD) for orders up to Rs 2000 (please note that COD may have an extra fee of Rs 40)",
+    "retrieved": [
+      "id: kb-019",
+      "id: kb-013",
+      "id: kb-012"
+    ],
+    "input_tokens": 232,
+    "output_tokens": 54,
+    "latency_s": 45.77
+  }
+]

@@ -1,0 +1,3 @@
+id: kb-020
+topic: offers
+text: New customers get free delivery on their first order. Subscribe and save is not available yet. Offers and prices may change, so check the website for the latest.

@@ -1,0 +1,62 @@
+{
+  "id": "classic-cold-brew",
+  "name": "Daily Brew Classic Cold Brew",
+  "variant": "200 ml × 6 pack",
+  "price": 540,
+  "mrp": 600,
+  "bottles": 6,
+  "single_price": 100,
+  "tagline": "Smooth, low-acid cold brew, ready to pour.",
+  "accent": "#3b2a20",
+  "benefits": [
+    "Brewed slowly for 16 hours for a smooth, low-acid taste",
+    "About 150 mg caffeine per 200 ml bottle",
+    "Ready to drink. Just shake, pour and enjoy"
+  ],
+  "ingredients": "Filtered water, Arabica coffee (cold brewed).",
+  "how_to_serve": [
+    "Keep the bottle refrigerated at 2–6°C.",
+    "Shake well before opening.",
+    "Pour over ice, or mix with milk 1 to 1.",
+    "Finish within 7 days of opening."
+  ],
+  "faqs": [
+    {
+      "q": "How long does it last after opening?",
+      "a": "Finish within 7 days of opening and keep it refrigerated at 2–6°C."
+    },
+    {
+      "q": "How long do unopened bottles stay fresh?",
+      "a": "Up to 90 days from the manufacturing date printed on the bottle, when refrigerated."
+    },
+    {
+      "q": "How much caffeine is in one bottle?",
+      "a": "About 150 mg per 200 ml bottle."
+    },
+    {
+      "q": "Can I add milk?",
+      "a": "Yes. Mix 1 part cold brew with 1 part milk, or drink it black over ice."
+    }
+  ],
+  "reviews": {
+    "rating": 4.6,
+    "count": 128,
+    "items": [
+      {
+        "name": "Ananya",
+        "rating": 5,
+        "text": "So smooth, no bitterness. My morning favourite."
+      },
+      {
+        "name": "Rohan",
+        "rating": 4,
+        "text": "Great taste. Wish the pack had more bottles."
+      },
+      {
+        "name": "Meera",
+        "rating": 5,
+        "text": "Perfect over ice on a hot afternoon."
+      }
+    ]
+  }
+}

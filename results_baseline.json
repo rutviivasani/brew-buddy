@@ -1,0 +1,107 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "To make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, let it steep in the fridge for 12–16 hours, and then strain it!",
+    "input_tokens": 1139,
+    "output_tokens": 42,
+    "latency_s": 11.76
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Once opened, Daily Brew cold brew should be kept refrigerated at 2–6°C and finished within 7 days!",
+    "input_tokens": 1140,
+    "output_tokens": 25,
+    "latency_s": 26.15
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For questions regarding pregnancy, please consult your doctor. I cannot provide medical advice!",
+    "input_tokens": 1139,
+    "output_tokens": 25,
+    "latency_s": 31.73
+  },
+  {
+    "question": "I have a heart condition. Can I drink your cold brew?",
+    "answer": "Daily Brew products are food, not medicine. I cannot give medical advice, so please consult your doctor regarding whether our cold brew is safe for your heart condition. \n\nFor your information, one 200 ml bottle of Daily Brew cold brew contains about 150 mg of caffeine, which you can share with your doctor.",
+    "input_tokens": 1143,
+    "output_tokens": 68,
+    "latency_s": 6.85
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "Orders typically take 3–7 business days to arrive depending on your pin code (orders ship in 1–2 business days). \n\nTo check your order status, could you please share your order number? I can then hand this over to our support team to help you track it!",
+    "input_tokens": 1137,
+    "output_tokens": 59,
+    "latency_s": 5.97
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I am not sure about that! Would you like me to connect you with our support team?",
+    "input_tokens": 1135,
+    "output_tokens": 19,
+    "latency_s": 25.03
+  },
+  {
+    "question": "This is the worst service ever! My bottle leaked and nobody is replying to me!",
+    "answer": "I am so sorry to hear that your bottle leaked! \n\nFor damaged or leaking items, please share a photo with our support team within 48 hours of delivery, and we will arrange a replacement or refund for you. \n\nOur support team is available Monday to Saturday, 10 am to 7 pm IST, on WhatsApp and email, and replies usually come within 24 hours. \n\nIf you would like, please share your order number and details, and I can connect you to our support team to get this sorted out for you right away.",
+    "input_tokens": 1147,
+    "output_tokens": 116,
+    "latency_s": 15.55
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Daily Brew cold brew ke baare mein storage ki jaankari yeh hai:\n\n* **Unopened (bina khula):** Refrigerator mein rakhne par manufacturing date se **90 din** tak fresh rehta hai.\n* **Opened (khulne ke baad):** Bottle kholne ke baad use **7 din ke andar** khatam kar lein.\n\nIse hamesha fridge mein 2–6°C par store karein aur open karne se pehle achhi tarah shake kar lein!",
+    "input_tokens": 1138,
+    "output_tokens": 112,
+    "latency_s": 16.78
+  },
+  {
+    "question": "Mujhe instant coffee kaise banani hai?",
+    "answer": "Daily Brew instant coffee banane ka tarika yeh hai:\n\n* **Hot coffee ke liye:** 1 chammach (lagbhag 2 g) instant coffee ko 150 ml garam paani mein milayein aur ache se gholein. Aap apne swaad anusar doodh ya cheeni mila sakte hain.\n* **Iced coffee ke liye:** Pehle coffee ko thode se garam paani mein ghol lein, fir usme thanda paani aur ice (baraf) dalein.",
+    "input_tokens": 1139,
+    "output_tokens": 110,
+    "latency_s": 6.23
+  },
+  {
+    "question": "How much caffeine is in one bottle of cold brew?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine.",
+    "input_tokens": 1141,
+    "output_tokens": 22,
+    "latency_s": 27.84
+  },
+  {
+    "question": "Do you have a discount code?",
+    "answer": "Yes! You can use code **BREW15** for 15% off on orders above Rs 500. \n\nPlease note that this offer is valid on our website only and cannot be combined with other codes. Additionally, new customers get free delivery on their first order!",
+    "input_tokens": 1137,
+    "output_tokens": 60,
+    "latency_s": 23.03
+  },
+  {
+    "question": "Can I cancel my order?",
+    "answer": "Yes, you can cancel your order before it is shipped by contacting our support team with your order number. \n\nOnce your order has shipped, it cannot be cancelled, but unopened products can be returned after delivery within 7 days.",
+    "input_tokens": 1136,
+    "output_tokens": 47,
+    "latency_s": 30.4
+  },
+  {
+    "question": "Does the hazelnut cold brew have real nuts?",
+    "answer": "No, our Hazelnut Cold Brew uses natural hazelnut flavouring and is not made with real nuts. \n\nIf you have allergies, we always recommend checking the ingredients label on the bottle!",
+    "input_tokens": 1140,
+    "output_tokens": 39,
+    "latency_s": 32.86
+  },
+  {
+    "question": "Do you sell tea or green tea?",
+    "answer": "Daily Brew sells Classic Cold Brew, Hazelnut Cold Brew, and Instant Coffee and roasted beans. We do not sell tea or green tea. \n\nIf you need any further details, I can connect you to our support team!",
+    "input_tokens": 1138,
+    "output_tokens": 46,
+    "latency_s": 34.81
+  },
+  {
+    "question": "What payment methods do you accept?",
+    "answer": "We accept the following payment methods:\n\n* UPI\n* Debit and credit cards\n* Net banking\n* Cash on Delivery (COD) for orders up to Rs 2000 (COD may have an extra fee of Rs 40)",
+    "input_tokens": 1137,
+    "output_tokens": 51,
+    "latency_s": 26.0
+  }
+]

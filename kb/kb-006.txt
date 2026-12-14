@@ -1,0 +1,3 @@
+id: kb-006
+topic: returns
+text: Unopened products can be returned within 7 days of delivery. Opened cold brew cannot be returned. For damaged or leaking items, share a photo with support within 48 hours for a replacement or refund.

@@ -1,0 +1,3 @@
+id: kb-016
+topic: products
+text: Hazelnut Cold Brew uses natural hazelnut flavouring and is not made with real nuts. Customers with allergies should always check the ingredients label on the bottle.

@@ -1,0 +1,3 @@
+id: kb-015
+topic: caffeine
+text: Cold brew is generally smoother and less acidic than hot coffee. Caffeine per serving of our cold brew is about 150 mg per 200 ml bottle. Decaf is not available at the moment.

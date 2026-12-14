@@ -1,0 +1,3 @@
+id: kb-011
+topic: storage
+text: Unopened cold brew bottles stay fresh for 90 days from the manufacturing date printed on the bottle when kept refrigerated. Shake well before opening.

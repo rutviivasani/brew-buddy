@@ -1,0 +1,57 @@
+{
+  "id": "hazelnut-cold-brew",
+  "name": "Daily Brew Hazelnut Cold Brew",
+  "variant": "200 ml × 6 pack",
+  "price": 600,
+  "mrp": 660,
+  "bottles": 6,
+  "single_price": 110,
+  "tagline": "Classic cold brew with a nutty hazelnut twist.",
+  "accent": "#6b4a2b",
+  "benefits": [
+    "Natural hazelnut flavouring, no real nuts used",
+    "Smooth and slightly sweet, no extra sugar needed",
+    "Ready to drink. Just shake, pour and enjoy"
+  ],
+  "ingredients": "Filtered water, Arabica coffee (cold brewed), natural hazelnut flavouring.",
+  "how_to_serve": [
+    "Keep the bottle refrigerated at 2–6°C.",
+    "Shake well before opening.",
+    "Pour over ice, or mix with milk 1 to 1.",
+    "Finish within 7 days of opening."
+  ],
+  "faqs": [
+    {
+      "q": "Does it contain real nuts?",
+      "a": "No. It uses natural hazelnut flavouring and is not made with real nuts. If you have allergies, always check the ingredients label."
+    },
+    {
+      "q": "How long does it last after opening?",
+      "a": "Finish within 7 days of opening and keep it refrigerated at 2–6°C."
+    },
+    {
+      "q": "Is it sugar-free?",
+      "a": "It contains a small amount of sugar. Check the nutrition label on the bottle for exact values."
+    },
+    {
+      "q": "Can I drink it hot?",
+      "a": "Do not microwave the bottle. Pour into a cup first if you want it warm."
+    }
+  ],
+  "reviews": {
+    "rating": 4.4,
+    "count": 64,
+    "items": [
+      {
+        "name": "Kavya",
+        "rating": 5,
+        "text": "Tastes like dessert, but not too sweet."
+      },
+      {
+        "name": "Arjun",
+        "rating": 4,
+        "text": "Lovely flavour, a bit sweeter than the classic."
+      }
+    ]
+  }
+}
