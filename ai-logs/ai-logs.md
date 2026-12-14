@@ -367,6 +367,10 @@ What I want:
 Keep the brand colours, the layout, the bottle and the typography exactly as they are.
 Before you edit anything, tell me how the swirl is built now (image, SVG or CSS) and what the most realistic option is.
 
+[screenshot: the hazelnut section at this stage. The ribbon looked like glossy plastic.]
+
+![hazelnut ribbon looking like plastic](images/hazelnut-glossy-ribbon-before.png)
+
 me - Current problems:
 - The ribbon is the same thickness everywhere and looks like glossy plastic.
 - The drips look like random scattered blobs and don't fall with gravity.
@@ -406,11 +410,11 @@ Layering: The syrup always passes behind the bottle. It also fades out softly be
 
 One thing to look out for: where a sharp section meets a blurred one, you may see a small step in focus. If it bothers you, tell me and I'll soften it.
 
-[screenshot: the animated homepage, as it looked at this stage]
+## A6. Details section, FAQs and reviews
+
+[screenshot: the animated homepage, which is what I wanted "Our Products" to open]
 
 ![animated homepage](images/animated-homepage.png)
-
-## A6. Details section, FAQs and reviews
 
 [Later, "Our Products" opened this plain product page instead of the animation. I told Claude: "we dont need this at all. our final part a should look like this (the animated website)".]
 
