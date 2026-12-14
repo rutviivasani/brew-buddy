@@ -327,6 +327,10 @@ Try it and tell me what to change: spin speed, colours, bean count, or the text.
 me - ![my reference images](images/image-4.png)
 [I added reference images.]
 
+[screenshot: the hazelnut section before this change (showcase_5)]
+
+![hazelnut section, showcase_5](images/hazelnut-showcase-5.png)
+
 claude - Sure, I'll take it from here. First I need to get the page file from your Downloads folder.
 
 Your page draws everything in Three.js 3D code. I'll rebuild the materials and models to look photographic, using your references as the guide. First I'm setting up a local copy so I can test it.
@@ -341,6 +345,10 @@ Depth: Beans far behind the bottle are softly blurred and the ones closest to th
 Hazelnut section: Whole hazelnuts and chopped pieces now fall in place of the shiny round balls. The caramel ribbon is thicker, with rolled edges and streaks running along it.
 
 ## A5. Hazelnut syrup: making it look real
+
+[screenshot: the hazelnut section at this stage. The ribbon looked like glossy plastic.]
+
+![hazelnut ribbon looking like plastic](images/hazelnut-glossy-ribbon-before.png)
 
 me - how to tell claude to improve this hazelnut swirl and make it realistic
 
@@ -367,9 +375,9 @@ What I want:
 Keep the brand colours, the layout, the bottle and the typography exactly as they are.
 Before you edit anything, tell me how the swirl is built now (image, SVG or CSS) and what the most realistic option is.
 
-[screenshot: the hazelnut section at this stage. The ribbon looked like glossy plastic.]
+[screenshot: the hazelnut section after Claude's "more realistic version" (showcase_6)]
 
-![hazelnut ribbon looking like plastic](images/hazelnut-glossy-ribbon-before.png)
+![hazelnut section, showcase_6](images/hazelnut-showcase-6.png)
 
 me - Current problems:
 - The ribbon is the same thickness everywhere and looks like glossy plastic.
