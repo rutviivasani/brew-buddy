@@ -15,25 +15,12 @@ Common errors
 404 or model not found: change MODEL in llm.py to "gemini-2.0-flash", then rerun.
 API key error: check that .env has your key and is in the main brew-buddy folder.
 
-me - tried with bth 2.5 and 2.0, both are giving errors
-[I sent a screenshot of the error]
+
+[I sent a screenshot of the error. even after claude suggesting to use 2.0 flash model, there was an error. I also tried 2.5, it failed too]
 
 ![404 error in the terminal](images/image.png)
 
-claude - The error tells us the fix. It says gemini-2.0-flash is no longer available and suggests gemini-3.8-flash.
-
-Fix
-
-In llm.py, change the MODEL line near the top to: MODEL = "gemini-3.8-flash"
-Save with Ctrl+S.
-Run python baseline.py again.
-
-If the new error mentions "thinking"
-
-Delete the line thinking_config=types.ThinkingConfig(thinking_budget=0), in llm.py (line 20 in your screenshot), then save and rerun.
-Newer models handle thinking differently, so that setting may not be accepted.
-
-Tell me what happens.
+[Later I read the Gemini documentation about which models are current, compared them, and used gemini-3.8-flash]
 
 
 ## 2. Heart-condition question misses the safety rule (kb-003)

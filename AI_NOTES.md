@@ -4,7 +4,7 @@ I used Claude as a coding assistant for both parts. This file lists where it was
 
 ## 3 things the AI got wrong
 
-1. **A retired model name.** The AI first wrote code with a Gemini model name that no longer exists. Running it gave a 404 error. I pasted the error back, and we switched to `gemini-3.8-flash` in `llm.py`. Lesson: model names change, so the model lives in one place (`llm.py`).
+1. **The AI gave me a model name that no longer exists. I caught it and fixed it myself.** The AI gave me a model name that no longer exists. I caught it and fixed it myself. My first run failed with a 404. The AI told me to use gemini-2.0-flash, but that model was retired, and the error came back. I also tried 2.5 myself and it failed too. I then read the Gemini documentation to see which models are current, compared them, and chose gemini-3.8-flash. I set it in one place (llm.py), so a future change is a one-line edit. Lesson: I don't trust an AI's model name until I run it and check it myself.
 
 2. **Version 1 retrieval missed important questions.** The first BM25 version looked fine on cost (about 3x cheaper). But while reading which KB entries it retrieved, I saw that "I have a heart condition" did not get kb-003, the medical safety rule. Checking all 15 questions showed two more misses: the leaked-bottle complaint and the Hinglish question ("kitne din chalega"). BM25 only matches exact words, so these did not find the right entries. When I scored the answers against `eval/expected.md`, #7 and #8 were bad. I fixed this in v2 with a small synonym list and the safety rule.
 
